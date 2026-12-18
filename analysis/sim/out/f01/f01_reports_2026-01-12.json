@@ -1,0 +1,188 @@
+{
+  "qwen25": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\n  \"week_start\": \"2026-01-12\",\n  \"fleet_summary\": \"72 active rooms, deterministic controller active\",\n  \"priority_actions\": [\n    {\n      \"rank\": 1,\n      \"room_id\": \"0004A30B0020495B\",\n      \"category\": \"stuck_sensor\",\n      \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving)\",\n      \"action_for_cfm\": \"Replace stuck sensor\"\n    },\n    {\n      \"rank\": 2,\n      \"room_id\": \"0004A30B002032B4\",\n      \"category\": \"stuck_sensor\",\n      \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving)\",\n      \"action_for_cfm\": \"Replace stuck sensor\"\n    },\n    {\n      \"rank\": 3,\n      \"room_id\": \"0004A30B002031E3\",\n      \"category\": \"overheating_empty\",\n      \"evidence\": \"36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours\",\n      \"action_for_cfm\": \"Replace heating element\"\n    },\n    {\n      \"rank\": 4,\n      \"room_id\": \"A81758FFFE04857E\",\n      \"category\": \"overheating_empty\",\n      \"evidence\": \"25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours\",\n      \"action_for_cfm\": \"Replace heating element\"\n    },\n    {\n      \"rank\": 5,\n      \"room_id\": \"A81758FFFE0362B3\",\n      \"category\": \"lights_on_empty\",\n      \"evidence\": \"26 dark empty hours (21-04h) lit (median 169.7 lux)\",\n      \"action_for_cfm\": \"Replace light fixture\"\n    }\n  ],\n  \"controller_changes_applied\": false\n} [end of text]",
+      "stderr_tail": "",
+      "wall_s": 30.21,
+      "prompt_tok": 739,
+      "prompt_tps": 207.9,
+      "gen_tok": 545,
+      "gen_tps": 23.3
+    },
+    "checks": {
+      "valid_json": true,
+      "controller_safe": true,
+      "n_actions": 5,
+      "hallucinated_rooms": 0,
+      "category_mismatches": 0,
+      "all_checks_passed": true
+    },
+    "report": {
+      "week_start": "2026-01-12",
+      "fleet_summary": "72 active rooms, deterministic controller active",
+      "priority_actions": [
+        {
+          "rank": 1,
+          "room_id": "0004A30B0020495B",
+          "category": "stuck_sensor",
+          "evidence": "night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Replace stuck sensor"
+        },
+        {
+          "rank": 2,
+          "room_id": "0004A30B002032B4",
+          "category": "stuck_sensor",
+          "evidence": "night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Replace stuck sensor"
+        },
+        {
+          "rank": 3,
+          "room_id": "0004A30B002031E3",
+          "category": "overheating_empty",
+          "evidence": "36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours",
+          "action_for_cfm": "Replace heating element"
+        },
+        {
+          "rank": 4,
+          "room_id": "A81758FFFE04857E",
+          "category": "overheating_empty",
+          "evidence": "25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours",
+          "action_for_cfm": "Replace heating element"
+        },
+        {
+          "rank": 5,
+          "room_id": "A81758FFFE0362B3",
+          "category": "lights_on_empty",
+          "evidence": "26 dark empty hours (21-04h) lit (median 169.7 lux)",
+          "action_for_cfm": "Replace light fixture"
+        }
+      ],
+      "controller_changes_applied": false
+    }
+  },
+  "qwen3": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\"week_start\": \"2026-01-12\", \"fleet_summary\": \"72 active rooms, deterministic controller active\", \"priority_actions\": [{\"rank\": 1, \"room_id\": \"0004A30B0020495B\", \"category\": \"stuck_sensor\", \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving) }, {\", \"action_for_cfm\": \"Replace sensor and check presence detection logic. Verify if the sensor is properly calibrated and if the presence detection is not conflicting with actual occupancy. Consider using a different sensor type if the current one is not functioning reliably.\"}, {\"rank\": 2, \"room_id\": \"0004A30B002032B4\", \"category\": \"stuck_sensor\", \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving) }, {\", \"action_for_cfm\": \"Replace sensor and check presence detection logic. Verify if the sensor is properly calibrated and if the presence detection is not conflicting with actual occupancy. Consider using a different sensor type if the current one is not functioning reliably.\"}, {\"rank\": 3, \"room_id\": \"0004A30B002031E3\", \"category\": \"overheating_empty\", \"evidence\": \"36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours }, {\", \"action_for_cfm\": \"Inspect and adjust thermostat settings to reduce heating output. Ensure that the room is not left unoccupied for extended periods and consider using a more energy-efficient thermostat.\"}, {\"rank\": 4, \"room_id\": \"A81758FFFE04857E\", \"category\": \"overheating_empty\", \"evidence\": \"25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours }, {\", \"action_for_cfm\": \"Inspect and adjust thermostat settings to reduce heating output. Ensure that the room is not left unoccupied for extended periods and consider using a more energy-efficient thermostat.\"}, {\"rank\": 5, \"room_id\": \"A81758FFFE0362B3\", \"category\": \"lights_on_empty\", \"evidence\": \"26 dark empty hours (21-04h) lit (median 169.7 lux) }, {\", \"action_for_cfm\": \"Turn off non-essential lighting in empty rooms. Implement a schedule to turn off lights when the room is unoccupied and ensure that lighting systems are energy-efficient.\"} ],\"controller_changes_applied\": false} [end of text]",
+      "stderr_tail": "",
+      "wall_s": 41.68,
+      "prompt_tok": 739,
+      "prompt_tps": 197.8,
+      "gen_tok": 663,
+      "gen_tps": 19.4
+    },
+    "checks": {
+      "valid_json": true,
+      "controller_safe": true,
+      "n_actions": 5,
+      "hallucinated_rooms": 0,
+      "category_mismatches": 0,
+      "all_checks_passed": true
+    },
+    "report": {
+      "week_start": "2026-01-12",
+      "fleet_summary": "72 active rooms, deterministic controller active",
+      "priority_actions": [
+        {
+          "rank": 1,
+          "room_id": "0004A30B0020495B",
+          "category": "stuck_sensor",
+          "evidence": "night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving) }, {",
+          "action_for_cfm": "Replace sensor and check presence detection logic. Verify if the sensor is properly calibrated and if the presence detection is not conflicting with actual occupancy. Consider using a different sensor type if the current one is not functioning reliably."
+        },
+        {
+          "rank": 2,
+          "room_id": "0004A30B002032B4",
+          "category": "stuck_sensor",
+          "evidence": "night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving) }, {",
+          "action_for_cfm": "Replace sensor and check presence detection logic. Verify if the sensor is properly calibrated and if the presence detection is not conflicting with actual occupancy. Consider using a different sensor type if the current one is not functioning reliably."
+        },
+        {
+          "rank": 3,
+          "room_id": "0004A30B002031E3",
+          "category": "overheating_empty",
+          "evidence": "36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours }, {",
+          "action_for_cfm": "Inspect and adjust thermostat settings to reduce heating output. Ensure that the room is not left unoccupied for extended periods and consider using a more energy-efficient thermostat."
+        },
+        {
+          "rank": 4,
+          "room_id": "A81758FFFE04857E",
+          "category": "overheating_empty",
+          "evidence": "25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours }, {",
+          "action_for_cfm": "Inspect and adjust thermostat settings to reduce heating output. Ensure that the room is not left unoccupied for extended periods and consider using a more energy-efficient thermostat."
+        },
+        {
+          "rank": 5,
+          "room_id": "A81758FFFE0362B3",
+          "category": "lights_on_empty",
+          "evidence": "26 dark empty hours (21-04h) lit (median 169.7 lux) }, {",
+          "action_for_cfm": "Turn off non-essential lighting in empty rooms. Implement a schedule to turn off lights when the room is unoccupied and ensure that lighting systems are energy-efficient."
+        }
+      ],
+      "controller_changes_applied": false
+    }
+  },
+  "bonsai": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\"week_start\": \"2026-01-12\", \"fleet_summary\": \"72 active rooms, deterministic controller active\", \"priority_actions\": [{\"rank\": 1, \"room_id\": \"0004A30B0020495B\", \"category\": \"stuck_sensor\", \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving) - 3 rooms\", \"action_for_cfm\": \"Address sensor blockage by recalibrating or replacing sensors in RN2483 rooms to ensure proper occupancy detection and prevent heating setbacks.\"}, {\"rank\": 2, \"room_id\": \"0004A30B002032B4\", \"category\": \"stuck_sensor\", \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving) - 7 rooms\", \"action_for_cfm\": \"Investigate sensor failures or low battery issues in RN2483 rooms to ensure reliable occupancy detection and prevent heating setbacks.\"}, {\"rank\": 3, \"room_id\": \"A81758FFFE0362CC\", \"category\": \"lights_on_empty\", \"evidence\": \"6 dark empty hours (21-04h) lit (median 181.0 lux) - 2 rooms\", \"action_for_cfm\": \"Review and adjust lighting in dark empty rooms to reduce energy consumption and prevent outages.\"}, {\"rank\": 4, \"room_id\": \"A81758FFFE0362B3\", \"category\": \"overheating_empty\", \"evidence\": \"36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours - 1 room\", \"action_for_cfm\": \"Monitor and adjust heating system settings in RN2483 rooms to prevent overheating and ensure energy efficiency.\"}, {\"rank\": 5, \"room_id\": \"A81758FFFE04857E\", \"category\": \"overheating_empty\", \"evidence\": \"25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours - 1 room\", \"action_for_cfm\": \"Investigate and optimize heating system performance in Elsy rooms to prevent overheating and reduce energy waste.\"}],\"controller_changes_applied\": false} [end of text]",
+      "stderr_tail": "",
+      "wall_s": 30.41,
+      "prompt_tok": 739,
+      "prompt_tps": 75.6,
+      "gen_tok": 592,
+      "gen_tps": 31.4
+    },
+    "checks": {
+      "valid_json": true,
+      "controller_safe": true,
+      "n_actions": 5,
+      "hallucinated_rooms": 0,
+      "category_mismatches": 1,
+      "all_checks_passed": false
+    },
+    "report": {
+      "week_start": "2026-01-12",
+      "fleet_summary": "72 active rooms, deterministic controller active",
+      "priority_actions": [
+        {
+          "rank": 1,
+          "room_id": "0004A30B0020495B",
+          "category": "stuck_sensor",
+          "evidence": "night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving) - 3 rooms",
+          "action_for_cfm": "Address sensor blockage by recalibrating or replacing sensors in RN2483 rooms to ensure proper occupancy detection and prevent heating setbacks."
+        },
+        {
+          "rank": 2,
+          "room_id": "0004A30B002032B4",
+          "category": "stuck_sensor",
+          "evidence": "night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving) - 7 rooms",
+          "action_for_cfm": "Investigate sensor failures or low battery issues in RN2483 rooms to ensure reliable occupancy detection and prevent heating setbacks."
+        },
+        {
+          "rank": 3,
+          "room_id": "A81758FFFE0362CC",
+          "category": "lights_on_empty",
+          "evidence": "6 dark empty hours (21-04h) lit (median 181.0 lux) - 2 rooms",
+          "action_for_cfm": "Review and adjust lighting in dark empty rooms to reduce energy consumption and prevent outages."
+        },
+        {
+          "rank": 4,
+          "room_id": "A81758FFFE0362B3",
+          "category": "overheating_empty",
+          "evidence": "36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours - 1 room",
+          "action_for_cfm": "Monitor and adjust heating system settings in RN2483 rooms to prevent overheating and ensure energy efficiency."
+        },
+        {
+          "rank": 5,
+          "room_id": "A81758FFFE04857E",
+          "category": "overheating_empty",
+          "evidence": "25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours - 1 room",
+          "action_for_cfm": "Investigate and optimize heating system performance in Elsy rooms to prevent overheating and reduce energy waste."
+        }
+      ],
+      "controller_changes_applied": false
+    }
+  }
+}

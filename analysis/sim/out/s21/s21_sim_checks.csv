@@ -1,0 +1,15 @@
+scenario,saving_pct,cold_h,deg_h
+VT10_fixed (check),2.922,481,989.284
+VT10_wilson_up_only,2.893,462,976.647
+VT10_wilson_bidir_42d,2.897,465,978.568
+VT10_wilson_bidir_0ret,2.905,468,980.187
+VT10_unified_fixed (check),3.06,494,1048.701
+VT10_unified_wilson_up_only,3.032,475,1036.318
+VT10_unified_wilson_bidir_42d,3.035,478,1038.239
+VT10_unified_wilson_bidir_0ret,3.044,481,1039.858
+VT10_unified + buf -2C (exact Wx),3.03,467,1038.083
+VT10_unified + buf -3C (exact Wx),3.016,461,1035.676
+"VT10_unified (Wx +2C too warm, no buf)",3.096,519,1059.368
+"VT10_unified (Wx +2C too warm, buf -2C)",3.06,494,1048.701
+"VT10_unified (Wx +4C too warm, no buf)",3.132,546,1073.045
+"VT10_unified (Wx +4C too warm, buf -2C)",3.096,519,1059.368

@@ -1,0 +1,52 @@
+{
+ "type": "object",
+ "properties": {
+  "fleet_summary": {
+   "type": "string"
+  },
+  "priority_actions": {
+   "type": "array",
+   "minItems": 3,
+   "maxItems": 5,
+   "items": {
+    "type": "object",
+    "properties": {
+     "rank": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+     },
+     "room_id": {
+      "type": "string",
+      "enum": [
+       "0004A30B002032B4",
+       "0004A30B002038B7",
+       "0004A30B002031E3",
+       "A81758FFFE04857E",
+       "A81758FFFE0362B3",
+       "A81758FFFE0362CC"
+      ]
+     },
+     "action_for_cfm": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "rank",
+     "room_id",
+     "action_for_cfm"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "controller_changes_applied": {
+   "const": false
+  }
+ },
+ "required": [
+  "fleet_summary",
+  "priority_actions",
+  "controller_changes_applied"
+ ],
+ "additionalProperties": false
+}

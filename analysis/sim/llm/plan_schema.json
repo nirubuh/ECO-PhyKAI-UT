@@ -1,0 +1,338 @@
+{
+ "type": "object",
+ "properties": {
+  "days": {
+   "type": "array",
+   "prefixItems": [
+    {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Mon"
+        },
+        "plan": {
+         "const": "heat"
+        },
+        "arrival_h": {
+         "type": "integer",
+         "minimum": 5,
+         "maximum": 22
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Mon"
+        },
+        "plan": {
+         "const": "setback"
+        },
+        "arrival_h": {
+         "type": "null"
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Tue"
+        },
+        "plan": {
+         "const": "heat"
+        },
+        "arrival_h": {
+         "type": "integer",
+         "minimum": 5,
+         "maximum": 22
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Tue"
+        },
+        "plan": {
+         "const": "setback"
+        },
+        "arrival_h": {
+         "type": "null"
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Wed"
+        },
+        "plan": {
+         "const": "heat"
+        },
+        "arrival_h": {
+         "type": "integer",
+         "minimum": 5,
+         "maximum": 22
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Wed"
+        },
+        "plan": {
+         "const": "setback"
+        },
+        "arrival_h": {
+         "type": "null"
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Thu"
+        },
+        "plan": {
+         "const": "heat"
+        },
+        "arrival_h": {
+         "type": "integer",
+         "minimum": 5,
+         "maximum": 22
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Thu"
+        },
+        "plan": {
+         "const": "setback"
+        },
+        "arrival_h": {
+         "type": "null"
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Fri"
+        },
+        "plan": {
+         "const": "heat"
+        },
+        "arrival_h": {
+         "type": "integer",
+         "minimum": 5,
+         "maximum": 22
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Fri"
+        },
+        "plan": {
+         "const": "setback"
+        },
+        "arrival_h": {
+         "type": "null"
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Sat"
+        },
+        "plan": {
+         "const": "heat"
+        },
+        "arrival_h": {
+         "type": "integer",
+         "minimum": 5,
+         "maximum": 22
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Sat"
+        },
+        "plan": {
+         "const": "setback"
+        },
+        "arrival_h": {
+         "type": "null"
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    },
+    {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Sun"
+        },
+        "plan": {
+         "const": "heat"
+        },
+        "arrival_h": {
+         "type": "integer",
+         "minimum": 5,
+         "maximum": 22
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      },
+      {
+       "type": "object",
+       "properties": {
+        "day": {
+         "const": "Sun"
+        },
+        "plan": {
+         "const": "setback"
+        },
+        "arrival_h": {
+         "type": "null"
+        }
+       },
+       "required": [
+        "day",
+        "plan",
+        "arrival_h"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    }
+   ],
+   "minItems": 7,
+   "maxItems": 7
+  }
+ },
+ "required": [
+  "days"
+ ],
+ "additionalProperties": false
+}

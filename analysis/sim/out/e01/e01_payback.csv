@@ -1,0 +1,71 @@
+building,planner,label,pi_power,what,kwh_saved_window,pi_kwh_window,pi_kwh_year,pi_share_pct,payback_days
+carre,C2_safeguard,current rule,2.0 W,total saving,23545.44,7.44,17.52,0.03,0.12
+carre,C2_safeguard,current rule,3.6 W,total saving,23545.44,13.39,31.54,0.06,0.21
+carre,C2+A_rule_90+VT10_sg,new method,2.0 W,total saving,25463.95,7.44,17.52,0.03,0.11
+carre,C2+A_rule_90+VT10_sg,new method,2.0 W,extra vs current rule,1918.52,7.44,17.52,0.39,1.42
+carre,C2+A_rule_90+VT10_sg,new method,3.6 W,total saving,25463.95,13.39,31.54,0.05,0.19
+carre,C2+A_rule_90+VT10_sg,new method,3.6 W,extra vs current rule,1918.52,13.39,31.54,0.7,2.55
+carre,C2+VT10_sg,"new method, energy-focused",2.0 W,total saving,26859.24,7.44,17.52,0.03,0.1
+carre,C2+VT10_sg,"new method, energy-focused",2.0 W,extra vs current rule,3313.8,7.44,17.52,0.22,0.82
+carre,C2+VT10_sg,"new method, energy-focused",3.6 W,total saving,26859.24,13.39,31.54,0.05,0.18
+carre,C2+VT10_sg,"new method, energy-focused",3.6 W,extra vs current rule,3313.8,13.39,31.54,0.4,1.48
+citadel,C2_safeguard,current rule,2.0 W,total saving,2766.93,7.44,17.52,0.27,0.98
+citadel,C2_safeguard,current rule,3.6 W,total saving,2766.93,13.39,31.54,0.48,1.77
+citadel,C2+A_rule_90+VT10_sg,new method,2.0 W,total saving,2992.39,7.44,17.52,0.25,0.91
+citadel,C2+A_rule_90+VT10_sg,new method,2.0 W,extra vs current rule,225.45,7.44,17.52,3.3,12.05
+citadel,C2+A_rule_90+VT10_sg,new method,3.6 W,total saving,2992.39,13.39,31.54,0.45,1.63
+citadel,C2+A_rule_90+VT10_sg,new method,3.6 W,extra vs current rule,225.45,13.39,31.54,5.94,21.68
+citadel,C2+VT10_sg,"new method, energy-focused",2.0 W,total saving,3156.35,7.44,17.52,0.24,0.86
+citadel,C2+VT10_sg,"new method, energy-focused",2.0 W,extra vs current rule,389.42,7.44,17.52,1.91,6.97
+citadel,C2+VT10_sg,"new method, energy-focused",3.6 W,total saving,3156.35,13.39,31.54,0.42,1.55
+citadel,C2+VT10_sg,"new method, energy-focused",3.6 W,extra vs current rule,389.42,13.39,31.54,3.44,12.55
+horst,C2_safeguard,current rule,2.0 W,total saving,53470.84,7.44,17.52,0.01,0.05
+horst,C2_safeguard,current rule,3.6 W,total saving,53470.84,13.39,31.54,0.03,0.09
+horst,C2+A_rule_90+VT10_sg,new method,2.0 W,total saving,57827.73,7.44,17.52,0.01,0.05
+horst,C2+A_rule_90+VT10_sg,new method,2.0 W,extra vs current rule,4356.88,7.44,17.52,0.17,0.62
+horst,C2+A_rule_90+VT10_sg,new method,3.6 W,total saving,57827.73,13.39,31.54,0.02,0.08
+horst,C2+A_rule_90+VT10_sg,new method,3.6 W,extra vs current rule,4356.88,13.39,31.54,0.31,1.12
+horst,C2+VT10_sg,"new method, energy-focused",2.0 W,total saving,60996.37,7.44,17.52,0.01,0.04
+horst,C2+VT10_sg,"new method, energy-focused",2.0 W,extra vs current rule,7525.53,7.44,17.52,0.1,0.36
+horst,C2+VT10_sg,"new method, energy-focused",3.6 W,total saving,60996.37,13.39,31.54,0.02,0.08
+horst,C2+VT10_sg,"new method, energy-focused",3.6 W,extra vs current rule,7525.53,13.39,31.54,0.18,0.65
+ravelijn,C2_safeguard,current rule,2.0 W,total saving,8845.56,7.44,17.52,0.08,0.31
+ravelijn,C2_safeguard,current rule,3.6 W,total saving,8845.56,13.39,31.54,0.15,0.55
+ravelijn,C2+A_rule_90+VT10_sg,new method,2.0 W,total saving,9566.31,7.44,17.52,0.08,0.28
+ravelijn,C2+A_rule_90+VT10_sg,new method,2.0 W,extra vs current rule,720.75,7.44,17.52,1.03,3.77
+ravelijn,C2+A_rule_90+VT10_sg,new method,3.6 W,total saving,9566.31,13.39,31.54,0.14,0.51
+ravelijn,C2+A_rule_90+VT10_sg,new method,3.6 W,extra vs current rule,720.75,13.39,31.54,1.86,6.78
+ravelijn,C2+VT10_sg,"new method, energy-focused",2.0 W,total saving,10090.49,7.44,17.52,0.07,0.27
+ravelijn,C2+VT10_sg,"new method, energy-focused",2.0 W,extra vs current rule,1244.93,7.44,17.52,0.6,2.18
+ravelijn,C2+VT10_sg,"new method, energy-focused",3.6 W,total saving,10090.49,13.39,31.54,0.13,0.48
+ravelijn,C2+VT10_sg,"new method, energy-focused",3.6 W,extra vs current rule,1244.93,13.39,31.54,1.08,3.93
+technohal,C2_safeguard,current rule,2.0 W,total saving,6377.02,7.44,17.52,0.12,0.43
+technohal,C2_safeguard,current rule,3.6 W,total saving,6377.02,13.39,31.54,0.21,0.77
+technohal,C2+A_rule_90+VT10_sg,new method,2.0 W,total saving,6896.63,7.44,17.52,0.11,0.39
+technohal,C2+A_rule_90+VT10_sg,new method,2.0 W,extra vs current rule,519.61,7.44,17.52,1.43,5.23
+technohal,C2+A_rule_90+VT10_sg,new method,3.6 W,total saving,6896.63,13.39,31.54,0.19,0.71
+technohal,C2+A_rule_90+VT10_sg,new method,3.6 W,extra vs current rule,519.61,13.39,31.54,2.58,9.41
+technohal,C2+VT10_sg,"new method, energy-focused",2.0 W,total saving,7274.52,7.44,17.52,0.1,0.37
+technohal,C2+VT10_sg,"new method, energy-focused",2.0 W,extra vs current rule,897.51,7.44,17.52,0.83,3.03
+technohal,C2+VT10_sg,"new method, energy-focused",3.6 W,total saving,7274.52,13.39,31.54,0.18,0.67
+technohal,C2+VT10_sg,"new method, energy-focused",3.6 W,extra vs current rule,897.51,13.39,31.54,1.49,5.45
+vrijhof,C2_safeguard,current rule,2.0 W,total saving,12614.43,7.44,17.52,0.06,0.22
+vrijhof,C2_safeguard,current rule,3.6 W,total saving,12614.43,13.39,31.54,0.11,0.39
+vrijhof,C2+A_rule_90+VT10_sg,new method,2.0 W,total saving,13642.28,7.44,17.52,0.05,0.2
+vrijhof,C2+A_rule_90+VT10_sg,new method,2.0 W,extra vs current rule,1027.84,7.44,17.52,0.72,2.64
+vrijhof,C2+A_rule_90+VT10_sg,new method,3.6 W,total saving,13642.28,13.39,31.54,0.1,0.36
+vrijhof,C2+A_rule_90+VT10_sg,new method,3.6 W,extra vs current rule,1027.84,13.39,31.54,1.3,4.76
+vrijhof,C2+VT10_sg,"new method, energy-focused",2.0 W,total saving,14389.8,7.44,17.52,0.05,0.19
+vrijhof,C2+VT10_sg,"new method, energy-focused",2.0 W,extra vs current rule,1775.36,7.44,17.52,0.42,1.53
+vrijhof,C2+VT10_sg,"new method, energy-focused",3.6 W,total saving,14389.8,13.39,31.54,0.09,0.34
+vrijhof,C2+VT10_sg,"new method, energy-focused",3.6 W,extra vs current rule,1775.36,13.39,31.54,0.75,2.75
+zilverling,C2_safeguard,current rule,2.0 W,total saving,13174.47,7.44,17.52,0.06,0.21
+zilverling,C2_safeguard,current rule,3.6 W,total saving,13174.47,13.39,31.54,0.1,0.37
+zilverling,C2+A_rule_90+VT10_sg,new method,2.0 W,total saving,14247.94,7.44,17.52,0.05,0.19
+zilverling,C2+A_rule_90+VT10_sg,new method,2.0 W,extra vs current rule,1073.48,7.44,17.52,0.69,2.53
+zilverling,C2+A_rule_90+VT10_sg,new method,3.6 W,total saving,14247.94,13.39,31.54,0.09,0.34
+zilverling,C2+A_rule_90+VT10_sg,new method,3.6 W,extra vs current rule,1073.48,13.39,31.54,1.25,4.55
+zilverling,C2+VT10_sg,"new method, energy-focused",2.0 W,total saving,15028.65,7.44,17.52,0.05,0.18
+zilverling,C2+VT10_sg,"new method, energy-focused",2.0 W,extra vs current rule,1854.18,7.44,17.52,0.4,1.46
+zilverling,C2+VT10_sg,"new method, energy-focused",3.6 W,total saving,15028.65,13.39,31.54,0.09,0.33
+zilverling,C2+VT10_sg,"new method, energy-focused",3.6 W,extra vs current rule,1854.18,13.39,31.54,0.72,2.64

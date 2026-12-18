@@ -1,0 +1,6 @@
+mode_id,placement,reads_per_room_day,tx_per_room_day,bytes_per_room_day,pi_compute_j_per_room_day,ble_node_active_j_day,ble_pipeline_j_room_day,lora_pipeline_j_room_day,temp_mae_c,winter_heat_saved_pct,winter_heat_saved_mwh_7bldg,cold_hours_72rooms,ble_active_saving_vs_B0_pct,lora_pipeline_saving_vs_B0_pct
+M0_always_on_B0,Static polling + gateway,288.0,288.0,23040.0,1.2e-05,0.095,7.871,8.424,0.0,2.7,120.8,773,0.0,0.0
+M1_device_only_B4,Device-only event/quiet sensing,149.9,52.9,4232.0,0.0,0.0417,7.8177,3.6875,0.067,2.7,120.8,773,56.1,56.2
+M2_edge_assisted_v4,Adaptive B4 node + Pi 5 v4 rules,149.9,52.9,4232.0,1.2e-05,0.0417,7.8177,3.6875,0.067,3.0,134.2,452,56.1,56.2
+M3_adaptive_split_v4_s23_llm,Adaptive B4 + Pi 5 v4/s23 + Hailo weekly LLM,149.9,52.9,4232.0,0.188802,0.0417,8.0065,3.8763,0.067,3.6,161.1,438,56.1,54.0
+M4_t3_low_power_degraded,T3 Fidelity Reduction (low batt/lossy),34.9,23.3,1864.0,1.2e-05,0.0106,7.7866,3.0667,0.14,2.95,132.0,465,88.8,63.6

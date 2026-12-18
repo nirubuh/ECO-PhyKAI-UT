@@ -1,0 +1,106 @@
+{
+  "qwen25": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\n  \"week_start\": \"2026-01-12\",\n  \"fleet_summary\": \"Top flagged rooms for CFM: 1. room_id=0004A30B002032B4 (RN2483) | category=stuck_sensor | night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving). 2. room_id=0004A30B002038B7 (RN2483) | category=stuck_sensor | night_occ=100.0% (00-04h), night_lux_median=0.0, hist_light=too_few; blocks heating setbacks (0% saving). 3. room_id=0004A30B002031E3 (RN2483) | category=overheating_empty | 36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours. 4. room_id=A81758FFFE04857E (Elsys) | category=overheating_empty | 25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours. 5. room_id=A81758FFFE0362B3 (Elsys) | category=lights_on_empty | 26 dark empty hours (21-04h) lit (median 169.7 lux). 6. room_id=A81758FFFE0362CC (Elsys) | category=lights_on_empty | 6 dark empty hours (21-04h) lit (median 181.0 lux).\",\n  \"priority_actions\": [\n    {\n      \"rank\": 1,\n      \"room_id\": \"0004A30B002032B4\",\n      \"category\": \"stuck_sensor\",\n      \"evidence\": \"dark at night (low lux), check on site whether the PIR faces a heat source/draft or is stuck vs. genuine 24/7 use (if lit, verify if it is a 24/7 room/lab). Overheating_empty -> check radiator valve (TRV), local thermostat override, or BMS heating schedule; lights_on_empty -> verify on site whether lighting was left on manually, is required safety lighting, or needs a switch/timer check; sensor_outage -> check sensor battery voltage and LoRaWAN gateway connectivity.\",\n      \"action_for_cfm\": \"1. Check PIR sensor on site to ensure it is not facing a heat source or draft. 2. Verify if the room is a 24/7 use and check the radiator valve (TRV) or local thermostat override. 3. Check if the lighting was left on manually or if it is required safety lighting. 4. Verify if the sensor battery voltage is low and check the LoRaWAN gateway connectivity.\"\n    },\n    {\n      \"rank\": 2,\n      \"",
+      "stderr_tail": "",
+      "wall_s": 35.35,
+      "prompt_tok": 891,
+      "prompt_tps": 212.0,
+      "gen_tok": 699,
+      "gen_tps": 24.5
+    },
+    "checks": {
+      "valid_json": false,
+      "controller_safe": false,
+      "n_actions": 0,
+      "hallucinated_rooms": -1,
+      "category_mismatches": -1,
+      "all_checks_passed": false
+    },
+    "report": null
+  },
+  "qwen3": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\"week_start\": \"2026-01-12\", \"fleet_summary\": \"3 rooms with stuck sensors blocking heating setbacks, 7 rooms with overheating due to empty time, and 2 rooms with lights left on in empty hours.\", \"priority_actions\": [{\"rank\":1,\"room_id\":\"0004A30B002032B4\",\"category\":\"stuck_sensor\",\"evidence\":\"sensor is dark at night, likely stuck or blocked\",\"action_for_cfm\":\"check PIR face for heat source/draft or sensor stuck vs. 24/7 use\"},{\"rank\":2,\"room_id\":\"0004A30B002038B7\",\"category\":\"stuck_sensor\",\"evidence\":\"sensor is dark at night, likely stuck or blocked\",\"action_for_cfm\":\"check PIR face for heat source/draft or sensor stuck vs. 24/7 use\"},{\"rank\":3,\"room_id\":\"A81758FFFE04857E\",\"category\":\"overheating_empty\",\"evidence\":\"36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours\",\"action_for_cfm\":\"check radiator valve (TRV) or local thermostat override\"},{\"rank\":4,\"room_id\":\"A81758FFFE0362B3\",\"category\":\"lights_on_empty\",\"evidence\":\"26 dark empty hours (21-04h) lit (median 169.7 lux)\",\"action_for_cfm\":\"verify lighting was left on manually or check if required safety lighting\"},{\"rank\":5,\"room_id\":\"A81758FFFE0362CC\",\"category\":\"lights_on_empty\",\"evidence\":\"6 dark empty hours (21-04h) lit (median 181.0 lux)\",\"action_for_cfm\":\"check if lighting was left on manually or if required safety lighting\"}],\"controller_changes_applied\":false} [end of text]",
+      "stderr_tail": "",
+      "wall_s": 27.23,
+      "prompt_tok": 891,
+      "prompt_tps": 192.1,
+      "gen_tok": 441,
+      "gen_tps": 21.9
+    },
+    "checks": {
+      "valid_json": true,
+      "controller_safe": true,
+      "n_actions": 5,
+      "hallucinated_rooms": 0,
+      "category_mismatches": 0,
+      "all_checks_passed": true
+    },
+    "report": {
+      "week_start": "2026-01-12",
+      "fleet_summary": "3 rooms with stuck sensors blocking heating setbacks, 7 rooms with overheating due to empty time, and 2 rooms with lights left on in empty hours.",
+      "priority_actions": [
+        {
+          "rank": 1,
+          "room_id": "0004A30B002032B4",
+          "category": "stuck_sensor",
+          "evidence": "sensor is dark at night, likely stuck or blocked",
+          "action_for_cfm": "check PIR face for heat source/draft or sensor stuck vs. 24/7 use"
+        },
+        {
+          "rank": 2,
+          "room_id": "0004A30B002038B7",
+          "category": "stuck_sensor",
+          "evidence": "sensor is dark at night, likely stuck or blocked",
+          "action_for_cfm": "check PIR face for heat source/draft or sensor stuck vs. 24/7 use"
+        },
+        {
+          "rank": 3,
+          "room_id": "A81758FFFE04857E",
+          "category": "overheating_empty",
+          "evidence": "36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours",
+          "action_for_cfm": "check radiator valve (TRV) or local thermostat override"
+        },
+        {
+          "rank": 4,
+          "room_id": "A81758FFFE0362B3",
+          "category": "lights_on_empty",
+          "evidence": "26 dark empty hours (21-04h) lit (median 169.7 lux)",
+          "action_for_cfm": "verify lighting was left on manually or check if required safety lighting"
+        },
+        {
+          "rank": 5,
+          "room_id": "A81758FFFE0362CC",
+          "category": "lights_on_empty",
+          "evidence": "6 dark empty hours (21-04h) lit (median 181.0 lux)",
+          "action_for_cfm": "check if lighting was left on manually or if required safety lighting"
+        }
+      ],
+      "controller_changes_applied": false
+    }
+  },
+  "bonsai": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\"week_start\": \"2026-01-12\", \"fleet_summary\": \"The week saw 3 rooms with stuck presence sensors, 7 rooms with overheated empty spaces, and 2 rooms with lights left on at night, all of which impact heating efficiency and energy use. The highest impact was on room_id=0004A30B002032B4, which has a stuck sensor causing 0% saving on heating setbacks, while room_id=A81758FFFE0362CC has lights left on at night, leading to 6 dark hours of lighting that may require adjustment.\", \"priority_actions\": [{\"rank\": 1, \"room_id\": \"0004A30B002032B4\", \"category\": \"stuck_sensor\", \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving) - check if sensor is stuck or if it's a 24/7 room/lab and verify if heating is being blocked properly.\",\"action_for_cfm\": \"Check if sensor is stuck or if it's a 24/7 room/lab and verify if heating is being blocked properly.\"}, {\"rank\": 2, \"room_id\": \"A81758FFFE0362CC\", \"category\": \"lights_on_empty\", \"evidence\": \"6 dark empty hours (21-04h) lit (median 181.0 lux) - verify if lighting was left on manually, is required safety lighting, or needs a switch/timer check.\",\"action_for_cfm\": \"Verify if lighting was left on manually, is required safety lighting, or needs a switch/timer check.\"}, {\"rank\": 3, \"room_id\": \"A81758FFFE04857E\", \"category\": \"overheating_empty\", \"evidence\": \"25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours - check radiator valve (TRV), local thermostat override, or BMS heating schedule.\",\"action_for_cfm\": \"Check radiator valve (TRV), local thermostat override, or BMS heating schedule.\"}, {\"rank\": 4, \"room_id\": \"0004A30B002031E3\", \"category\": \"overheating_empty\", \"evidence\": \"36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours - check radiator valve (TRV), local thermostat override, or BMS heating schedule.\",\"action_for_cfm\": \"Check radiator valve (TRV), local thermostat override, or BMS heating schedule.\"}, {\"rank\": 5, \"room_id\": \"0004A30B002038B7\", \"category\": \"stuck_sensor\", \"evidence\": \"night_occ=100.0% (00-04h), night_lux_median=0.0, hist_light=too_few",
+      "stderr_tail": "",
+      "wall_s": 36.1,
+      "prompt_tok": 891,
+      "prompt_tps": 79.2,
+      "gen_tok": 699,
+      "gen_tps": 29.9
+    },
+    "checks": {
+      "valid_json": false,
+      "controller_safe": false,
+      "n_actions": 0,
+      "hallucinated_rooms": -1,
+      "category_mismatches": -1,
+      "all_checks_passed": false
+    },
+    "report": null
+  }
+}

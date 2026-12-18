@@ -1,0 +1,6 @@
+metric,value,unit,notes
+"Pi 5 idle power (PMIC regulated rails, measured)",1.621,W,"176 samples, min 1.414 W, max 2.181 W (default OS)"
+"Pi 5 idle energy (PMIC rails, per building)",14.2,kWh/year,6.03 kWh over 155-day winter window
+"Pi 5 conservative wall-plug power (1.5x PMIC, est)",2.43,W,21.31 kWh/year per building (Hailo off)
+v4 controller CPU energy above idle (measured),0.1372,J / 72-room winter,11.8 uJ/room-day (1.26 W x 0.109 s)
+Module F Qwen3-1.7B weekly brief (est Pi CPU),1.674,Wh / 23-wk winter,0.0728 Wh/week = 0.520 J/room-day across 72 rooms

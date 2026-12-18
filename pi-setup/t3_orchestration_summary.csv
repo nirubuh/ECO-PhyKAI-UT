@@ -1,0 +1,4 @@
+strategy,netem_backend,steps,wall_s,pi_pmic_mean_w,node_energy_mj,backhaul_bytes,mean_latency_ms,p95_latency_ms,offload_ok,offload_fail,advisories_completed,advisories_total_due,critical_sla_violations,node_energy_saving_vs_static_pct,backhaul_bytes_saving_vs_static_pct
+Static_Always_Offload,emulated_socket_netem,70,9.26,1.934,2047.5,37520,92.81,500.0,56,14,12,14,1,0.0,0.0
+Static_Local_Only,emulated_socket_netem,70,0.52,1.7664,847.0,0,0.1,0.1,0,0,0,14,0,58.6,100.0
+T3_Adaptive_Orchestrator,emulated_socket_netem,70,0.72,1.8344,770.5,11600,0.65,0.2,4,0,14,14,0,62.4,69.1

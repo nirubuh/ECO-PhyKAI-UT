@@ -1,0 +1,195 @@
+{
+  "qwen25": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\n  \"fleet_summary\": \"The week saw significant issues with room occupancy and heating performance. Stuck sensors in rooms 0004A30B002032B4 and 0004A30B002038B7 caused heating setbacks, while overheating in empty rooms 0004A30B002031E3 and Elsys A81758FFFE04857E led to high temperatures. Additionally, lights were left on in empty rooms 0004A30B002031E3 and Elsys A81758FFFE0362B3, causing unnecessary energy use.\",\n  \"priority_actions\": [\n    {\n      \"rank\": 1,\n      \"room_id\": \"0004A30B002032B4\",\n      \"action_for_cfm\": \"Check PIR placement and heat source for room 0004A30B002032B4.\"\n    },\n    {\n      \"rank\": 2,\n      \"room_id\": \"0004A30B002038B7\",\n      \"action_for_cfm\": \"Verify 24/7 use of room 0004A30B002038B7.\"\n    },\n    {\n      \"rank\": 3,\n      \"room_id\": \"0004A30B002031E3\",\n      \"action_for_cfm\": \"Check radiator valve (TRV) and thermostat override for room 0004A30B002031E3.\"\n    },\n    {\n      \"rank\": 4,\n      \"room_id\": \"A81758FFFE04857E\",\n      \"action_for_cfm\": \"Check battery and LoRaWAN link for room A81758FFFE04857E.\"\n    },\n    {\n      \"rank\": 5,\n      \"room_id\": \"A81758FFFE0362B3\",\n      \"action_for_cfm\": \"Check manual switch and safety lighting for room A81758FFFE0362B3.\"\n    }\n  ],\n  \"controller_changes_applied\": false\n} [end of text]",
+      "stderr_tail": "",
+      "wall_s": 32.51,
+      "prompt_tok": 851,
+      "prompt_tps": 206.6,
+      "gen_tok": 524,
+      "gen_tps": 21.0
+    },
+    "checks": {
+      "valid_json": true,
+      "controller_safe": true,
+      "n_actions": 5,
+      "hallucinated_rooms": 0,
+      "duplicate_rooms": 0,
+      "all_checks_passed": true
+    },
+    "report": {
+      "week_start": "2026-01-12",
+      "fleet_summary": "The week saw significant issues with room occupancy and heating performance. Stuck sensors in rooms 0004A30B002032B4 and 0004A30B002038B7 caused heating setbacks, while overheating in empty rooms 0004A30B002031E3 and Elsys A81758FFFE04857E led to high temperatures. Additionally, lights were left on in empty rooms 0004A30B002031E3 and Elsys A81758FFFE0362B3, causing unnecessary energy use.",
+      "priority_actions": [
+        {
+          "rank": 1,
+          "room_id": "0004A30B002032B4",
+          "family": "RN2483",
+          "category": "stuck_sensor",
+          "evidence_deterministic": "night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Check PIR placement and heat source for room 0004A30B002032B4."
+        },
+        {
+          "rank": 2,
+          "room_id": "0004A30B002038B7",
+          "family": "RN2483",
+          "category": "stuck_sensor",
+          "evidence_deterministic": "night_occ=100.0% (00-04h), night_lux_median=0.0, hist_light=too_few; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Verify 24/7 use of room 0004A30B002038B7."
+        },
+        {
+          "rank": 3,
+          "room_id": "0004A30B002031E3",
+          "family": "RN2483",
+          "category": "overheating_empty",
+          "evidence_deterministic": "36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours",
+          "action_for_cfm": "Check radiator valve (TRV) and thermostat override for room 0004A30B002031E3."
+        },
+        {
+          "rank": 4,
+          "room_id": "A81758FFFE04857E",
+          "family": "Elsys",
+          "category": "overheating_empty",
+          "evidence_deterministic": "25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours",
+          "action_for_cfm": "Check battery and LoRaWAN link for room A81758FFFE04857E."
+        },
+        {
+          "rank": 5,
+          "room_id": "A81758FFFE0362B3",
+          "family": "Elsys",
+          "category": "lights_on_empty",
+          "evidence_deterministic": "26 dark empty hours (21-04h) lit (median 169.7 lux)",
+          "action_for_cfm": "Check manual switch and safety lighting for room A81758FFFE0362B3."
+        }
+      ],
+      "controller_changes_applied": false
+    }
+  },
+  "qwen3": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\"fleet_summary\": \"3 stuck_sensor rooms (100% night_occ) block heating setbacks; 2 lights_on_empty rooms (52 dark h) lit during empty hours; 7 overheating_empty rooms (180h >22.5C) at 25-23.8C\", \"priority_actions\": [{\"rank\":1,\"room_id\":\"0004A30B002032B4\",\"action_for_cfm\":\"Check PIR placement/heat source vs. 24/7 use\"},{\"rank\":2,\"room_id\":\"0004A30B002038B7\",\"action_for_cfm\":\"Verify 24/7 room/lab status\"},{\"rank\":3,\"room_id\":\"A81758FFFE04857E\",\"action_for_cfm\":\"Check radiator valve/thermostat override\"},{\"rank\":4,\"room_id\":\"A81758FFFE0362B3\",\"action_for_cfm\":\"Verify manual switch/safety lighting/occupancy timer\"}],\"controller_changes_applied\":false} [end of text]",
+      "stderr_tail": "",
+      "wall_s": 21.83,
+      "prompt_tok": 851,
+      "prompt_tps": 186.8,
+      "gen_tok": 245,
+      "gen_tps": 17.4
+    },
+    "checks": {
+      "valid_json": true,
+      "controller_safe": true,
+      "n_actions": 4,
+      "hallucinated_rooms": 0,
+      "duplicate_rooms": 0,
+      "all_checks_passed": true
+    },
+    "report": {
+      "week_start": "2026-01-12",
+      "fleet_summary": "3 stuck_sensor rooms (100% night_occ) block heating setbacks; 2 lights_on_empty rooms (52 dark h) lit during empty hours; 7 overheating_empty rooms (180h >22.5C) at 25-23.8C",
+      "priority_actions": [
+        {
+          "rank": 1,
+          "room_id": "0004A30B002032B4",
+          "family": "RN2483",
+          "category": "stuck_sensor",
+          "evidence_deterministic": "night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Check PIR placement/heat source vs. 24/7 use"
+        },
+        {
+          "rank": 2,
+          "room_id": "0004A30B002038B7",
+          "family": "RN2483",
+          "category": "stuck_sensor",
+          "evidence_deterministic": "night_occ=100.0% (00-04h), night_lux_median=0.0, hist_light=too_few; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Verify 24/7 room/lab status"
+        },
+        {
+          "rank": 3,
+          "room_id": "A81758FFFE04857E",
+          "family": "Elsys",
+          "category": "overheating_empty",
+          "evidence_deterministic": "25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours",
+          "action_for_cfm": "Check radiator valve/thermostat override"
+        },
+        {
+          "rank": 4,
+          "room_id": "A81758FFFE0362B3",
+          "family": "Elsys",
+          "category": "lights_on_empty",
+          "evidence_deterministic": "26 dark empty hours (21-04h) lit (median 169.7 lux)",
+          "action_for_cfm": "Verify manual switch/safety lighting/occupancy timer"
+        }
+      ],
+      "controller_changes_applied": false
+    }
+  },
+  "bonsai": {
+    "timing": {
+      "returncode": 0,
+      "stdout": "{\"fleet_summary\": \"Fleet issues include stuck sensors in 3 rooms and overheated empty spaces in 7 rooms, with 2 rooms having lights on at night and 1 room experiencing sensor outages. The CFM team should focus on PIR placement, heat sources, and sensor checks for the highest-impact rooms.\", \"priority_actions\": [{\"rank\": 1, \"room_id\": \"0004A30B002032B4\", \"action_for_cfm\": \"Check PIR placement and heat source for RN2483 to identify potential sensor blockage and overheating issues.\"}, {\"rank\": 2, \"room_id\": \"0004A30B002038B7\", \"action_for_cfm\": \"Verify if 24/7 use in RN2483 to ensure proper sensor functionality and prevent heating setbacks.\"}, {\"rank\": 3, \"room_id\": \"0004A30B002031E3\", \"action_for_cfm\": \"Inspect radiator valve, thermostat override, and BMS schedule for overheating in RN2483.\"}, {\"rank\": 4, \"room_id\": \"A81758FFFE04857E\", \"action_for_cfm\": \"Review radiator valve and thermostat settings for overheating in Elsys.\"}, {\"rank\": 5, \"room_id\": \"A81758FFFE0362B3\", \"action_for_cfm\": \"Check manual switches and occupancy timer for lights on in Elsys.\"}],\"controller_changes_applied\": false} [end of text]",
+      "stderr_tail": "",
+      "wall_s": 24.51,
+      "prompt_tok": 851,
+      "prompt_tps": 75.2,
+      "gen_tok": 357,
+      "gen_tps": 31.0
+    },
+    "checks": {
+      "valid_json": true,
+      "controller_safe": true,
+      "n_actions": 5,
+      "hallucinated_rooms": 0,
+      "duplicate_rooms": 0,
+      "all_checks_passed": true
+    },
+    "report": {
+      "week_start": "2026-01-12",
+      "fleet_summary": "Fleet issues include stuck sensors in 3 rooms and overheated empty spaces in 7 rooms, with 2 rooms having lights on at night and 1 room experiencing sensor outages. The CFM team should focus on PIR placement, heat sources, and sensor checks for the highest-impact rooms.",
+      "priority_actions": [
+        {
+          "rank": 1,
+          "room_id": "0004A30B002032B4",
+          "family": "RN2483",
+          "category": "stuck_sensor",
+          "evidence_deterministic": "night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Check PIR placement and heat source for RN2483 to identify potential sensor blockage and overheating issues."
+        },
+        {
+          "rank": 2,
+          "room_id": "0004A30B002038B7",
+          "family": "RN2483",
+          "category": "stuck_sensor",
+          "evidence_deterministic": "night_occ=100.0% (00-04h), night_lux_median=0.0, hist_light=too_few; blocks heating setbacks (0% saving)",
+          "action_for_cfm": "Verify if 24/7 use in RN2483 to ensure proper sensor functionality and prevent heating setbacks."
+        },
+        {
+          "rank": 3,
+          "room_id": "0004A30B002031E3",
+          "family": "RN2483",
+          "category": "overheating_empty",
+          "evidence_deterministic": "36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours",
+          "action_for_cfm": "Inspect radiator valve, thermostat override, and BMS schedule for overheating in RN2483."
+        },
+        {
+          "rank": 4,
+          "room_id": "A81758FFFE04857E",
+          "family": "Elsys",
+          "category": "overheating_empty",
+          "evidence_deterministic": "25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours",
+          "action_for_cfm": "Review radiator valve and thermostat settings for overheating in Elsys."
+        },
+        {
+          "rank": 5,
+          "room_id": "A81758FFFE0362B3",
+          "family": "Elsys",
+          "category": "lights_on_empty",
+          "evidence_deterministic": "26 dark empty hours (21-04h) lit (median 169.7 lux)",
+          "action_for_cfm": "Check manual switches and occupancy timer for lights on in Elsys."
+        }
+      ],
+      "controller_changes_applied": false
+    }
+  }
+}

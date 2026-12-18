@@ -1,0 +1,6 @@
+model,saving_cen_%,cold_h,heat_saved_MWh_cen,heat_saved_MWh_range,sys_elec_yr_PMIC_kWh,sys_elec_yr_wall1.5x_kWh,EROI_vs_yr_PMIC,payback_yr_PMIC_h,payback_yr_wall_h
+C2_safeguard (old rule),2.7,773,120.9,92.0 - 137.9,99.4,149.2,1216.0,3.1,4.6
+v3_predeclared (VT10),2.92,481,130.7,100.8 - 149.8,99.4,149.2,1315.0,2.8,4.2
+v4_combined (16 C flat),3.0,452,134.1,104.0 - 153.5,99.4,149.2,1349.0,2.8,4.1
+v4 + 15C closures + skip_hol,3.48,441,155.7,118.2 - 177.2,99.4,149.2,1566.0,2.4,3.6
+v4 + 15C long24h + skip_hol,3.6,438,161.0,121.2 - 183.1,99.4,149.2,1619.0,2.3,3.4

@@ -1,0 +1,9 @@
+target,model,coverage_target_pct,q,val_coverage_pct,val_mean_hours,val_days,note
+A,QR,90,0.15,90.1,2.27,1608,
+A,QR,95,0.05,96.6,3.06,1608,
+A,rule,90,0.05,90.6,1.97,967,
+A,rule,95,0.02,91.7,2.07,967,target not reached
+D,QR,90,0.98,93.6,2.44,1599,
+D,QR,95,0.98,93.6,2.44,1599,target not reached
+D,rule,90,0.98,82.4,5.43,959,target not reached
+D,rule,95,0.98,82.4,5.43,959,target not reached

@@ -1,0 +1,70 @@
+{
+  "summaries": [
+    {
+      "strategy": "Static_Always_Offload",
+      "netem_backend": "emulated_socket_netem",
+      "steps": 70,
+      "wall_s": 9.26,
+      "pi_pmic_mean_w": 1.934,
+      "node_energy_mj": 2047.5,
+      "backhaul_bytes": 37520,
+      "mean_latency_ms": 92.81,
+      "p95_latency_ms": 500.0,
+      "offload_ok": 56,
+      "offload_fail": 14,
+      "advisories_completed": 12,
+      "advisories_total_due": 14,
+      "critical_sla_violations": 1,
+      "actions": {
+        "EDGE_OFFLOAD": 70
+      },
+      "node_energy_saving_vs_static_pct": 0.0,
+      "backhaul_bytes_saving_vs_static_pct": 0.0
+    },
+    {
+      "strategy": "Static_Local_Only",
+      "netem_backend": "emulated_socket_netem",
+      "steps": 70,
+      "wall_s": 0.52,
+      "pi_pmic_mean_w": 1.7664,
+      "node_energy_mj": 847.0,
+      "backhaul_bytes": 0,
+      "mean_latency_ms": 0.1,
+      "p95_latency_ms": 0.1,
+      "offload_ok": 0,
+      "offload_fail": 0,
+      "advisories_completed": 0,
+      "advisories_total_due": 14,
+      "critical_sla_violations": 0,
+      "actions": {
+        "LOCAL_INFERENCE": 70
+      },
+      "node_energy_saving_vs_static_pct": 58.6,
+      "backhaul_bytes_saving_vs_static_pct": 100.0
+    },
+    {
+      "strategy": "T3_Adaptive_Orchestrator",
+      "netem_backend": "emulated_socket_netem",
+      "steps": 70,
+      "wall_s": 0.72,
+      "pi_pmic_mean_w": 1.8344,
+      "node_energy_mj": 770.5,
+      "backhaul_bytes": 11600,
+      "mean_latency_ms": 0.65,
+      "p95_latency_ms": 0.2,
+      "offload_ok": 4,
+      "offload_fail": 0,
+      "advisories_completed": 14,
+      "advisories_total_due": 14,
+      "critical_sla_violations": 0,
+      "actions": {
+        "EDGE_OFFLOAD": 4,
+        "LOCAL_INFERENCE": 34,
+        "DEFERRED_PROCESSING": 22,
+        "FIDELITY_REDUCTION": 10
+      },
+      "node_energy_saving_vs_static_pct": 62.4,
+      "backhaul_bytes_saving_vs_static_pct": 69.1
+    }
+  ]
+}

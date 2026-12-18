@@ -1,0 +1,4 @@
+hb_quiet_h,reads_per_day,reads_vs_B2_%,msgs_per_day,msgs_vs_B0_%,temp_MAE,temp_p99,max_dead_sensor_delay_h
+1,146.9,50.0,40.9,12.8,0.067,0.4,1
+2,146.9,50.0,35.0,10.9,0.074,0.4,2
+3,146.9,50.0,33.4,10.5,0.078,0.4,3

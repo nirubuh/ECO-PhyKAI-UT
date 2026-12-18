@@ -1,0 +1,40 @@
+# ==============================================================================
+# ECO-PhyKAI Repository .gitignore (optimized for personal GitHub + Git LFS)
+# ==============================================================================
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Editor / OS temp files
+.vscode/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+~WRL*
+*.tmp
+
+# Large downloadable LLM weights & external binaries (see README.md for links)
+models/
+tools/
+
+# Zephyr / nRF Connect SDK build trees (contain ~193 MB intermediates + auto-generated keys)
+# Prebuilt flashable image is preserved in firmware/thingy53-climate/release/dfu_application.zip
+firmware/*/build/
+thingy53-pi5-ai/thingy53/build/
+
+# Redundant 2.0 GB raw JSON export (100% lossless duplicate of data/eemcs-ecokai.parquet)
+data/eemcs-ecokai.json/
+
+# Rebuildable derived Parquet tables (~450 MB; deterministically rebuilt by analysis/clean/c01..c07)
+# Keeps README.md files and data/derived/sensor_map.csv tracked in Git!
+data/clean/*.parquet
+data/derived/*.parquet
+
+# Word document backups (optional: uncomment below to also ignore backup/)
+# writeup/backup/

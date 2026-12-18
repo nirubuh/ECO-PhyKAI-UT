@@ -1,0 +1,3 @@
+mode,param,k_ns,fired_days,fired_pct,unused_caught_pct,late_all,late_H1,late_H2,hours_all,hours_H1,hours_H2,status,setting,target_pct
+fixed,17,2,343.0,11.23,99.38,7.29,0.0,9.23,0.7,0.8,0.68,eligible_all_and_halves,NS10,10.0
+fixed,18,1,330.0,10.81,99.38,3.64,0.0,4.65,0.62,0.71,0.6,eligible_all_and_halves,NS05,5.0

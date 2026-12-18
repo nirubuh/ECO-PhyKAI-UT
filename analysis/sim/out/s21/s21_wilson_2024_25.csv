@@ -1,0 +1,9 @@
+room_group,setting,fired_pct,return_rate_pct,hours_set_back,raises,lowers
+confirmed,fixed,85.52,7.26,3.55,0.0,0.0
+confirmed,wilson,84.11,6.58,3.48,9.0,0.0
+confirmed,wilson_bidir_0ret,84.42,6.8,3.51,10.0,4.0
+confirmed,wilson_bidir_42d,84.11,6.58,3.5,9.0,1.0
+unconfirmed,fixed,85.11,20.61,3.8,0.0,0.0
+unconfirmed,wilson,77.18,15.2,2.7,33.0,0.0
+unconfirmed,wilson_bidir_0ret,78.28,15.94,3.09,34.0,25.0
+unconfirmed,wilson_bidir_42d,77.24,15.19,2.74,33.0,7.0

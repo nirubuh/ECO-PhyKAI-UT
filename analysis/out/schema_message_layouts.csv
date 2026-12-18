@@ -1,0 +1,31 @@
+layout,keys_present,family,rows,sensors,first_seen,last_seen
+1,sensor + time_received + batt_status + humidity + light + motion + temp_c,RN2483,5654632,40,2024-08-01,2026-03-04
+2,sensor + time_received + batt_mv + humidity + light + motion + presence + temp_c,Elsys,4905110,43,2024-08-01,2026-03-04
+3,sensor + time_received + motion + presence,Elsys,642705,42,2024-08-01,2026-03-04
+4,sensor + time_received + batt_mv + humidity + light + motion + temp_c,Elsys,523807,4,2024-08-01,2026-03-04
+5,sensor + time_received + humidity + temp_c,ASCII-EUI,244022,18,2024-08-01,2026-03-04
+6,sensor + time_received + batt_mv + humidity + light + motion + sound_avg + sound_peak + temp_c,Elsys,220240,2,2025-02-11,2026-03-04
+7,sensor + time_received + motion,Elsys,112817,3,2024-08-01,2026-03-04
+8,sensor + time_received + batt_mv + co2 + humidity + light + motion + temp_c,Elsys,112470,1,2024-08-01,2026-03-04
+9,sensor + time_received + activity_level + presence,ASCII-EUI,74846,18,2024-08-01,2026-03-04
+10,sensor + time_received + batt_mv + presence,ASCII-EUI,19656,18,2024-08-01,2026-03-04
+11,sensor + time_received + AccCfg + AccPer + Ack + DrDef + DrMax + DrMin + Header + LBT + LightPer + LinkCheck + Lock + Mode + OTA + PirCfg + PirPer + Plan + Port + RhPer + SendPer + SensorType + SplPer + SubBand + TempPer + VddPer + Version,Elsys,16545,40,2024-08-01,2026-02-27
+12,sensor + time_received + batt_mv,ASCII-EUI,13031,18,2024-08-01,2026-03-04
+13,sensor + time_received + batt_mv + hw_ver + pcb_id + sw_ver,ASCII-EUI,3909,18,2024-08-01,2026-03-02
+14,sensor + time_received + ir_external_temp + ir_internal_temp + motion + presence,Elsys,1371,1,2024-08-01,2026-01-27
+15,sensor + time_received + batt_mv + debug_info + humidity + motion + presence + temp_c,Elsys,1289,1,2024-08-01,2026-03-02
+16,sensor + time_received + batt_mv + debug_info + motion + presence,Elsys,431,1,2024-08-06,2026-03-02
+17,sensor + time_received + batt_mv + debug_info + light + motion + presence,Elsys,273,15,2024-09-02,2026-02-26
+18,sensor + time_received + batt_mv + humidity + hw_ver + pcb_id + sw_ver + temp_c,ASCII-EUI,223,18,2024-08-02,2026-02-09
+19,sensor + time_received + batt_mv + humidity + ir_external_temp + ir_internal_temp + light + motion + presence + temp_c,Elsys,50,1,2024-08-01,2025-12-15
+20,sensor + time_received + activity_level + batt_mv + hw_ver + pcb_id + presence + sw_ver,ASCII-EUI,27,14,2024-08-02,2025-11-11
+21,sensor + time_received + batt_mv + humidity + temp_c,ASCII-EUI,17,9,2024-08-31,2025-08-12
+22,sensor + time_received + activity_level + batt_mv + humidity + hw_ver + pcb_id + presence + sw_ver + temp_c,ASCII-EUI,13,8,2024-08-30,2026-01-26
+23,sensor + time_received + batt_mv + debug_info + light + motion,Elsys,13,1,2025-05-23,2025-05-23
+24,sensor + time_received + batt_mv + debug_info + humidity + light + motion + temp_c,Elsys,9,1,2025-05-23,2025-05-23
+25,sensor + time_received + batt_mv + debug_info + light + motion + sound_avg + sound_peak,Elsys,8,1,2025-04-15,2025-12-23
+26,sensor + time_received + activity_level + humidity + presence + temp_c,ASCII-EUI,5,4,2024-08-02,2025-01-31
+27,sensor + time_received + AccCfg + AccPer + Ack + Custom1 + DrDef + DrMax + DrMin + Header + LBT + LightPer + LinkCheck + Lock + Mode + OTA + PirCfg + PirPer + Plan + Port + RhPer + SendPer + SensorType + SplPer + SubBand + TempPer + VddPer + Version,Elsys,5,1,2025-02-14,2025-12-14
+28,sensor + time_received + activity_level + batt_mv + presence,ASCII-EUI,4,4,2024-09-09,2024-12-04
+29,sensor + time_received + AccCfg + AccPer + Ack + Co2Cfg + Co2Per + DrDef + DrMax + DrMin + Header + LBT + LightPer + LinkCheck + Lock + Mode + OTA + PirCfg + PirPer + Plan + Port + RhPer + SendPer + SensorType + SplPer + SubBand + TempPer + VddPer + Version,Elsys,3,3,2025-02-14,2025-07-16
+30,sensor + time_received + AccCfg + AccPer + Ack + DrDef + DrMax + DrMin + Header + LBT + LightPer + LinkCheck + Lock + Mode + OTA + PirCfg + PirPer + Plan + Port + RhPer + SendPer + SensorType + SoundPer + SplPer + SubBand + TempPer + VddPer + Version,Elsys,2,2,2025-02-11,2025-02-14

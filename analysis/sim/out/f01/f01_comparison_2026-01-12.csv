@@ -1,0 +1,4 @@
+model,wall_s_laptop,prompt_tok,gen_tok,total_tok,under_2048,valid_json,n_actions,hallucinated_rooms,category_mismatches,all_checks_passed,est_pi5_wh_per_week,est_pi5_wh_23wk_season
+qwen25,30.21,739,545,1284,True,True,5,0,0,True,0.1007,2.316
+qwen3,41.68,739,663,1402,True,True,5,0,0,True,0.1389,3.195
+bonsai,30.41,739,592,1331,True,True,5,0,1,False,0.1014,2.331

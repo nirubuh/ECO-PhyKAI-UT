@@ -1,0 +1,52 @@
+{
+  "fleet": {
+    "week_start": "2026-01-12",
+    "week_end": "2026-01-18",
+    "active_rooms": 72,
+    "rooms_stuck_sensor": 3,
+    "rooms_overheating_empty": 7,
+    "rooms_lights_on_empty": 2,
+    "rooms_outage_or_low_batt": 0,
+    "total_overheat_empty_h": 180,
+    "total_lights_empty_night_h": 52
+  },
+  "candidates": [
+    {
+      "room_id": "0004A30B0020495B",
+      "family": "RN2483",
+      "category": "stuck_sensor",
+      "metrics": "night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving)"
+    },
+    {
+      "room_id": "0004A30B002032B4",
+      "family": "RN2483",
+      "category": "stuck_sensor",
+      "metrics": "night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving)"
+    },
+    {
+      "room_id": "0004A30B002031E3",
+      "family": "RN2483",
+      "category": "overheating_empty",
+      "metrics": "36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours"
+    },
+    {
+      "room_id": "A81758FFFE04857E",
+      "family": "Elsys",
+      "category": "overheating_empty",
+      "metrics": "25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours"
+    },
+    {
+      "room_id": "A81758FFFE0362B3",
+      "family": "Elsys",
+      "category": "lights_on_empty",
+      "metrics": "26 dark empty hours (21-04h) lit (median 169.7 lux)"
+    },
+    {
+      "room_id": "A81758FFFE0362CC",
+      "family": "Elsys",
+      "category": "lights_on_empty",
+      "metrics": "6 dark empty hours (21-04h) lit (median 181.0 lux)"
+    }
+  ],
+  "prompt": "Building Weekly Monitoring Digest: 2026-01-12 to 2026-01-18\nFleet overview (72 active rooms, deterministic controller active):\n- Stuck-presence / always-occupied rooms (night_occ >=50%): 3 rooms\n- Overheated empty rooms (>22.5 C for >=10 empty h): 7 rooms (180 empty h total)\n- Lights left on in empty rooms at night (>=6 dark empty h): 2 rooms (52 dark empty h total)\n- Sensor outages (>=6 missing h) or low battery (<3.0 V): 0 rooms\n\nTop flagged rooms (pick the 3 to 5 highest-impact actions for CFM):\n- room_id=0004A30B0020495B (RN2483) | category=stuck_sensor | night_occ=100.0% (00-04h), night_lux_median=32.8, hist_light=too_few; blocks heating setbacks (0% saving)\n- room_id=0004A30B002032B4 (RN2483) | category=stuck_sensor | night_occ=100.0% (00-04h), night_lux_median=0.1, hist_light=dark; blocks heating setbacks (0% saving)\n- room_id=0004A30B002031E3 (RN2483) | category=overheating_empty | 36 empty hours >22.5 C (max 25.2 C) out of 80 empty hours\n- room_id=A81758FFFE04857E (Elsys) | category=overheating_empty | 25 empty hours >22.5 C (max 23.8 C) out of 142 empty hours\n- room_id=A81758FFFE0362B3 (Elsys) | category=lights_on_empty | 26 dark empty hours (21-04h) lit (median 169.7 lux)\n- room_id=A81758FFFE0362CC (Elsys) | category=lights_on_empty | 6 dark empty hours (21-04h) lit (median 181.0 lux)\n\nWrite the weekly CFM advisory JSON for week_start='2026-01-12'."
+}

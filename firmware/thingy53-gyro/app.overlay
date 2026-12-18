@@ -1,0 +1,5 @@
+/* The Thingy:53 board file describes the BMI270 but marks it "disabled".
+ * This overlay switches it on so Zephyr starts the bmi270 driver. */
+&bmi270 {
+	status = "okay";
+};

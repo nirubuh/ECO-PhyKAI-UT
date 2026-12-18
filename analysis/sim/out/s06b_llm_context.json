@@ -1,0 +1,1727 @@
+{
+ "source": "analysis/sim/s06b_closure_occupancy.py",
+ "schema_version": 1,
+ "kind": "observation",
+ "n_closures": 2,
+ "caveat": "Observed in only 2 Christmas closures (2024-25, 2025-26). Descriptive context, not a rule: occupancy in a past closure does not mean the room must be heated in the next one. Weigh against current evidence. Room = one sensor (placeholder map). Occupied = a stay of >= 15 min after 05:00.",
+ "use_note": "In a simulation, show the planner only closures that ended BEFORE the simulated week (e.g. for Christmas 2025-26 only the 2024-25 block) - no look-ahead.",
+ "fleet": [
+  {
+   "closure": "xmas_2024_25 (train)",
+   "kind": "observation",
+   "rooms": 35,
+   "room_days": 560,
+   "occupied_room_days": 229,
+   "occupied_share": 0.409,
+   "rooms_with_any_occupied_day": 24,
+   "top5_rooms_share_of_occupied_days": 0.349,
+   "median_occupied_hours_per_occupied_day": 23.0
+  },
+  {
+   "closure": "xmas_2025_26 (test)",
+   "kind": "observation",
+   "rooms": 74,
+   "room_days": 1162,
+   "occupied_room_days": 225,
+   "occupied_share": 0.194,
+   "rooms_with_any_occupied_day": 57,
+   "top5_rooms_share_of_occupied_days": 0.32,
+   "median_occupied_hours_per_occupied_day": 4.42
+  }
+ ],
+ "rooms": [
+  {
+   "room_id": "0004A30B001BA3B3",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 2.0,
+     "lecture_week_used_share_same_season": 0.934
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001E4019",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 0.83,
+     "lecture_week_used_share_same_season": 0.962
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001E43C9",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 4,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 3.33,
+     "lecture_week_used_share_same_season": 0.962
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001E7ED4",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 2.25,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001E9B95",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 2.71,
+     "lecture_week_used_share_same_season": 0.934
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001EB24F",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 12,
+     "weekday_occupied_days": 6,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 3.46,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001F92EE",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 4,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 3.79,
+     "lecture_week_used_share_same_season": 0.972
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001F958F",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 23.75,
+     "lecture_week_used_share_same_season": 0.94
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001F960A",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 4,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 3.58,
+     "lecture_week_used_share_same_season": 0.981
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FA7BD",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.707
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FBDE4",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 5,
+     "weekday_occupied_days": 3,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 3.75,
+     "lecture_week_used_share_same_season": 0.962
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FBF00",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.684
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FBF2C",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 2.67,
+     "lecture_week_used_share_same_season": 0.962
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FC68B",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 24.0,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FC9E3",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 6.29,
+     "lecture_week_used_share_same_season": 0.981
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FCAC3",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 0.67,
+     "lecture_week_used_share_same_season": 0.797
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 7,
+     "occupied_days": 7,
+     "weekday_occupied_days": 5,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 24.0,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FDEF2",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 24.0,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FDF5F",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 24.0,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FE21C",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 3.25,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FE7BD",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 3.83,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FE943",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 10,
+     "weekday_occupied_days": 5,
+     "weekend_occupied_days": 5,
+     "median_occupied_hours": 2.88,
+     "lecture_week_used_share_same_season": 0.962
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FEA11",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FFE27",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 23.79,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FFF1D",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 22.83,
+     "lecture_week_used_share_same_season": 0.865
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FFFCA",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 2.75,
+     "lecture_week_used_share_same_season": 0.962
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B001FFFDA",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 0.67,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00200058",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 10,
+     "weekday_occupied_days": 5,
+     "weekend_occupied_days": 5,
+     "median_occupied_hours": 2.54,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00201850",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 7.33,
+     "lecture_week_used_share_same_season": 0.972
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00201A5D",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 4,
+     "weekday_occupied_days": 4,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 1.12,
+     "lecture_week_used_share_same_season": 0.835
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00201F01",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 23.71,
+     "lecture_week_used_share_same_season": 0.94
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00201FF0",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.774
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 3,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 24.0,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B002031E3",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 6.5,
+     "lecture_week_used_share_same_season": 0.925
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B002032B4",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 23.67,
+     "lecture_week_used_share_same_season": 0.902
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 23.83,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00203856",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 1.42,
+     "lecture_week_used_share_same_season": 0.805
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B002038B7",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.669
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 24.0,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00203A13",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 3.08,
+     "lecture_week_used_share_same_season": 0.906
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00203B74",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 4,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 4.17,
+     "lecture_week_used_share_same_season": 0.972
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00204802",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 8.58,
+     "lecture_week_used_share_same_season": 0.896
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B0020495B",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 0.29,
+     "lecture_week_used_share_same_season": 0.729
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 24.0,
+     "lecture_week_used_share_same_season": 0.849
+    }
+   ]
+  },
+  {
+   "room_id": "0004A30B00204A53",
+   "family": "RN2483",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 2.88,
+     "lecture_week_used_share_same_season": 0.943
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE03629D",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 4.25,
+     "lecture_week_used_share_same_season": 0.113
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.019
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362A7",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 1.12,
+     "lecture_week_used_share_same_season": 0.707
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 1.42,
+     "lecture_week_used_share_same_season": 0.689
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362B3",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 0.25,
+     "lecture_week_used_share_same_season": 0.939
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362B4",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.896
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362B5",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 2.5,
+     "lecture_week_used_share_same_season": 0.915
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362B7",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 6.92,
+     "lecture_week_used_share_same_season": 0.934
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362B9",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 8.08,
+     "lecture_week_used_share_same_season": 0.887
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362BA",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.896
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362BB",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.849
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362BC",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 3.25,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362BE",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 1.71,
+     "lecture_week_used_share_same_season": 0.934
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362C1",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 2.88,
+     "lecture_week_used_share_same_season": 0.981
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362C2",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 3.0,
+     "lecture_week_used_share_same_season": 0.968
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362C3",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 6.75,
+     "lecture_week_used_share_same_season": 0.943
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362C5",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 7.33,
+     "lecture_week_used_share_same_season": 0.934
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362C7",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 12,
+     "weekday_occupied_days": 6,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 3.0,
+     "lecture_week_used_share_same_season": 0.962
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362C9",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 4,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 4.92,
+     "lecture_week_used_share_same_season": 0.976
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362CA",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 4.88,
+     "lecture_week_used_share_same_season": 0.953
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362CB",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 6.5,
+     "lecture_week_used_share_same_season": 0.98
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0362CC",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 10,
+     "weekday_occupied_days": 5,
+     "weekend_occupied_days": 5,
+     "median_occupied_hours": 4.04,
+     "lecture_week_used_share_same_season": 0.972
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0415F3",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 3,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 2.58,
+     "lecture_week_used_share_same_season": 0.571
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.623
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0415F5",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 2.5,
+     "lecture_week_used_share_same_season": 0.717
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0415F6",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 3,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 1.0,
+     "lecture_week_used_share_same_season": 0.714
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 0.92,
+     "lecture_week_used_share_same_season": 0.717
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0415F7",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 2,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 0.92,
+     "lecture_week_used_share_same_season": 0.549
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 0.83,
+     "lecture_week_used_share_same_season": 0.604
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE041E32",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 9.75,
+     "lecture_week_used_share_same_season": 0.917
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE041E33",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 11.42,
+     "lecture_week_used_share_same_season": 0.902
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE041E34",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 14,
+     "weekday_occupied_days": 9,
+     "weekend_occupied_days": 5,
+     "median_occupied_hours": 1.54,
+     "lecture_week_used_share_same_season": 0.949
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0464A4",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 5,
+     "weekday_occupied_days": 3,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 3.5,
+     "lecture_week_used_share_same_season": 0.981
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0464A5",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 12,
+     "weekday_occupied_days": 6,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 6.75,
+     "lecture_week_used_share_same_season": 1.0
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048165",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.774
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.698
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048166",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.774
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.689
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048167",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.797
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.708
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048168",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.812
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048169",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.737
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 0.25,
+     "lecture_week_used_share_same_season": 0.613
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04816A",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.714
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.67
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04816B",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.677
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.491
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04816D",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 11.0,
+     "lecture_week_used_share_same_season": 0.91
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.689
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04816E",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 16,
+     "weekday_occupied_days": 10,
+     "weekend_occupied_days": 6,
+     "median_occupied_hours": 12.08,
+     "lecture_week_used_share_same_season": 0.902
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.632
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048576",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 4.83,
+     "lecture_week_used_share_same_season": 0.972
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048577",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 3.42,
+     "lecture_week_used_share_same_season": 0.972
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048578",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 2,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 5.08,
+     "lecture_week_used_share_same_season": 0.981
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE048579",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 1,
+     "median_occupied_hours": 8.17,
+     "lecture_week_used_share_same_season": 0.981
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04857A",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 3,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 2,
+     "median_occupied_hours": 6.42,
+     "lecture_week_used_share_same_season": 0.972
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04857B",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.821
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04857C",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.566
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04857D",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.604
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04857E",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 1,
+   "closures": [
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 0.58,
+     "lecture_week_used_share_same_season": 0.604
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE04D1F3",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 0.5,
+     "lecture_week_used_share_same_season": 0.714
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 0,
+     "weekday_occupied_days": 0,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": null,
+     "lecture_week_used_share_same_season": 0.708
+    }
+   ]
+  },
+  {
+   "room_id": "A81758FFFE0775F3",
+   "family": "Elsys",
+   "kind": "observation",
+   "n_closures": 2,
+   "closures": [
+    {
+     "closure": "xmas_2024_25 (train)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 1.0,
+     "lecture_week_used_share_same_season": 0.481
+    },
+    {
+     "closure": "xmas_2025_26 (test)",
+     "known_days": 16,
+     "occupied_days": 1,
+     "weekday_occupied_days": 1,
+     "weekend_occupied_days": 0,
+     "median_occupied_hours": 3.67,
+     "lecture_week_used_share_same_season": 0.462
+    }
+   ]
+  }
+ ]
+}

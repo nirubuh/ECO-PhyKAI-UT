@@ -1,0 +1,7 @@
+family,occ_rule,occ_source,occupied_slots,isolated_pct,pct_of_family
+Elsys,motion_hold_5min,motion_this_slot,294,0.0,0.6
+Elsys,motion_hold_5min,motion_hold,90,0.0,0.2
+Elsys,presence,reported,49682,0.8,93.9
+Elsys,presence,carried,2821,0.0,5.3
+RN2483,motion_hold_5min,motion_this_slot,204498,0.0,94.2
+RN2483,motion_hold_5min,motion_hold,12571,0.0,5.8

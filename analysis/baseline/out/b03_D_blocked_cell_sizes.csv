@@ -1,0 +1,11 @@
+family,occupied_slots_in_hour,occupied_hours,pct
+Elsys,1 slot (5 min),1807,13.8
+Elsys,2 slots,1086,8.3
+Elsys,3-5 slots,1427,10.9
+Elsys,6-11 slots,2158,16.5
+Elsys,12 slots (whole hour),6591,50.4
+RN2483,1 slot (5 min),504,8.7
+RN2483,2 slots,2044,35.2
+RN2483,3-5 slots,635,10.9
+RN2483,6-11 slots,833,14.3
+RN2483,12 slots (whole hour),1789,30.8
