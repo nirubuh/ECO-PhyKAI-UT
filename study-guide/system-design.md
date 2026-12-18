@@ -1,6 +1,6 @@
 # System design: occupancy-based heating for university rooms (v4, 2026-11-30)
 
-*Short version for supervisors. Technical details: [system-design-technical.md](system-design-technical.md). Long-term 3-room BOM-based testbed design: [system-design-longterm-bom.md](system-design-longterm-bom.md). Updates v3 (2026-11-26) with the `s20`, `b04`, `f01 v3`, and `s21` improvements; the earlier LLM-centred plan ([architecture-and-baseline-plan.md](architecture-and-baseline-plan.md)) is kept as history.*
+*Short overview. Technical details: [system-design-technical.md](system-design-technical.md). Long-term 3-room BOM-based testbed design: [system-design-longterm-bom.md](system-design-longterm-bom.md). Incorporates the `s20`, `b04`, `f01 v3`, and `s21` improvements.*
 
 ## What the system does
 It turns the heating down in rooms that are empty and warms them up again in time for people. It uses the room sensors the university already has, and one small computer (a Raspberry Pi 5) per building.

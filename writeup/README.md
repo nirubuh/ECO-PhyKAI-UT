@@ -1,6 +1,6 @@
 # `writeup/` — Technical Reports & Traceable Python Diagrams
 
-Contains the final ECO-PhyKAI supervisor reports and the Python scripts that generate both the Word documents and all embedded figures.
+Contains the final ECO-PhyKAI technical reports and the Python scripts that generate both the Word documents and all embedded figures.
 
 ## Contents
 

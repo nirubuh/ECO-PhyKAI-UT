@@ -150,7 +150,7 @@ A pair (h → h+1) is used only if both hours exist, are exactly 1 h apart, both
 
 Written by `analysis/clean/c06_sensor_map.py` on 2026-11-23. Input (only read): `data/clean/sensor_hourly.parquet`.
 
-**Why:** the raw data identifies sensors only by DevEUI. There is no room, floor or building anywhere in it. Until the real mapping arrives (asked from CFM / the supervisor), **every sensor is treated as its own room**. New analysis scripts join on this file and group by `room_id`. Getting the real map then means replacing this one file and re-running. The script refuses to overwrite an existing file, so a real map can't be lost by accident.
+**Why:** the raw data identifies sensors only by DevEUI. There is no room, floor or building anywhere in it. Until the real mapping arrives (pending campus facilities mapping from CFM), **every sensor is treated as its own room**. New analysis scripts join on this file and group by `room_id`. Getting the real map then means replacing this one file and re-running. The script refuses to overwrite an existing file, so a real map can't be lost by accident.
 
 | Column | Type | Meaning |
 |---|---|---|

@@ -18,7 +18,7 @@ Each folder contains its own `README.md` with full details on its contents:
 | [`analysis/`](analysis/README.md) | Data cleaning, quality audits, adaptive sensing replay, thermal simulations, and energy balance. |
 | [`firmware/`](firmware/README.md) | Nordic Thingy:53 Zephyr firmware and prebuilt flashable DFU package. |
 | [`pi-setup/`](pi-setup/README.md) | Raspberry Pi 5 + Hailo-10H power benchmarks, live BLE test harness, and T3 orchestrator. |
-| [`writeup/`](writeup/README.md) | Final supervisor Word reports and Python scripts that generate all figures and documents. |
+| [`writeup/`](writeup/README.md) | Final Word reports and Python scripts that generate all figures and documents. |
 | [`study-guide/`](study-guide/README.md) | System design specifications and long-term BOM-based architecture. |
 | [`project details/`](project%20details/README.md) | ECO-PhyKAI project proposal, hardware BOM, and research task outline. |
 
