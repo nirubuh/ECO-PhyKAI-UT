@@ -36,5 +36,56 @@ data/eemcs-ecokai.json/
 data/clean/*.parquet
 data/derived/*.parquet
 
-# Word document backups (optional: uncomment below to also ignore backup/)
-# writeup/backup/
+# ==============================================================================
+# Excluded previous versions, backups, and non-core onboarding/Use Case 2 files
+# (Kept locally on disk; excluded from GitHub to keep the repo minimal)
+# ==============================================================================
+writeup/backup/
+writeup/ECO-PhyKAI_week-report_2026-11-27_full.docx
+writeup/make_writeup_full.py
+
+analysis/gyro/
+data/gyro/
+firmware/thingy53-gyro/
+study-guide/*gyro*
+study-guide/discarded/
+study-guide/day-summary-*.md
+study-guide/kit-guide.html
+study-guide/progress-update-*.html
+study-guide/plan-way-ahead-*.md
+study-guide/week-plan-*.md
+
+thingy53-pi5-ai/
+data/CentrifugalPump_Energy_Research/
+explore/
+data/samples/
+analysis/walkthrough.ipynb
+analysis/build_walkthrough.py
+analysis/make_samples.py
+
+analysis/sim/out/*_v1*/
+analysis/sim/out/*_v2*/
+analysis/sim/out/*_run1*/
+analysis/sim/out/*/v1_*/
+
+pi-setup/step4*.sh
+pi-setup/check-real-installs.cmd
+pi-setup/test.jpg
+pi-setup/pi5_low_power_mode.sh
+
+# Additional superseded backups, run logs, early exploration, and pre-v4 drafts
+SETUP-EXPLAINED.md
+analysis/sim/out/*_backup_*
+analysis/sim/out/*_log.txt
+analysis/sim/run_*.py
+analysis/sim/run_option_a.ps1
+analysis/sim/DOWNLOADS-timeseries.md
+analysis/0*.py
+analysis/out/
+analysis/REPORT-data-kpis.md
+analysis/requirements.txt
+study-guide/architecture-and-baseline-plan.md
+study-guide/cleaned-data-overview.md
+study-guide/data-insights-and-baseline.md
+study-guide/data-recheck-and-cleaning-plan.md
+study-guide/deployment-and-models.md

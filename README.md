@@ -10,19 +10,19 @@ Reproducible code, datasets, firmware, hardware benchmarks, and technical report
 
 | Folder | Contents |
 |---|---|
-| `data/` | Primary input datasets tracked via Git LFS: `eemcs-ecokai.parquet` (12.5M campus IoT messages, lossless copy of the raw 2 GB JSON), `building_energy_hourly.parquet`, `external/` (KNMI weather + UT academic calendar), `derived/sensor_map.csv`, `gyro/`, `CentrifugalPump_Energy_Research/`, and `samples/`. Derived `data/clean/*.parquet` and `data/derived/*.parquet` are rebuilt by `analysis/clean/c01..c07`. |
+| `data/` | Primary input datasets tracked via Git LFS: `eemcs-ecokai.parquet` (12.5M campus IoT messages, lossless copy of the raw 2 GB JSON), `building_energy_hourly.parquet`, `external/` (KNMI weather + UT academic calendar), and `derived/sensor_map.csv`. Derived `data/clean/*.parquet` and `data/derived/*.parquet` are rebuilt by `analysis/clean/c01..c07`. |
 | `analysis/` | Complete Python/DuckDB analysis suite: data cleaning (`clean/c01..c07`), quality checks (`recheck/`), sensor send-policy replay (`baseline/b01..b04`), 1R1C thermal & heating-control simulations (`sim/s01..s23`, `e01..e02`, `f01`), and saved CSV/JSON outputs. |
 | `firmware/thingy53-climate/` | Zephyr / nRF Connect SDK v3.4.2 firmware (`EcoPhyKAI`, Nordic `ipc_radio`) for **Nordic Thingy:53** implementing live BLE switching (`B0`/`B4`/`LOW`/`DEFER`), modular per-sensor control (`SENSOR <NAME> ON\|OFF`), and hardware active-time counters. Prebuilt flashable DFU package in `release/dfu_application.zip`. |
 | `pi-setup/` | **Raspberry Pi 5 + AI HAT+ 2 (Hailo-10H)** benchmark & orchestration scripts (`pmic_power_logger.py`, `pi_v4_controller_bench.py`, `pi_f01_hailo_bench.py`, `t1_benchmark_harness.py`, `t3_orchestrator.py`) and all measured hardware CSV/JSON logs. |
-| `study-guide/` | System design specifications (`system-design.md`, `system-design-technical.md`, `system-design-longterm-bom.md`), daily research logs, and setup notes. |
-| `writeup/` | Python scripts generating traceable matplotlib diagrams (`make_figures.py`, `make_longterm_figures.py`) and Word reports (`make_writeup.py`, `make_longterm_writeup.py`, `make_writeup_full.py`) + generated `.docx` reports. |
+| `study-guide/` | Final system design specifications (`system-design.md`, `system-design-technical.md`, and `system-design-longterm-bom.md`). |
+| `writeup/` | Python scripts generating traceable matplotlib diagrams (`make_figures.py`, `make_longterm_figures.py`) and Word reports (`make_writeup.py`, `make_longterm_writeup.py`) + generated `.docx` reports (`preliminary_work_ecophykai.docx`, `ECOPhyKAI_longterm_design.docx`). |
 | `project details/` | ECO-PhyKAI proposal PDF, climate BOM spreadsheet (`ECO-PhyKAI_BOM_Climate_v1.xlsx`), and physics research tasks. |
 
 ---
 
 ## 2. Quick Setup (Windows PowerShell / Linux)
 
-Make sure **Git LFS** is installed (`git lfs install`) before cloning so large `.parquet` and `.tdms` files download properly.
+Make sure **Git LFS** is installed (`git lfs install`) before cloning so large `.parquet` and `.zip` files download properly.
 
 ```powershell
 # 1. Create and activate Python virtual environment (Python 3.12+ recommended)

@@ -1,6 +1,0 @@
-
-===== 2026-11-25 10:06:29  waiting for run_followups.py to finish (checked every 60 s) =====
-
-===== 2026-11-25 10:06:29  run_followups.py is no longer running =====
-
-===== 2026-11-25 10:06:29  START s16 (C2 arrival shifted -1 / +1 / +2 h) =====

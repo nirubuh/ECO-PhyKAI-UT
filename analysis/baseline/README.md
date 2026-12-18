@@ -1,4 +1,4 @@
-# Baseline replays (work plan in `study-guide/architecture-and-baseline-plan.md`)
+# Baseline replays (see `study-guide/system-design-technical.md`)
 
 All scripts here are **read-only** on `data/`. They write only to `analysis/baseline/out/`.
 
