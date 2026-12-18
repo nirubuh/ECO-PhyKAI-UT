@@ -89,3 +89,5 @@ study-guide/cleaned-data-overview.md
 study-guide/data-insights-and-baseline.md
 study-guide/data-recheck-and-cleaning-plan.md
 study-guide/deployment-and-models.md
+analysis/sim/s10a_*.py
+analysis/sim/out/s10a_*
